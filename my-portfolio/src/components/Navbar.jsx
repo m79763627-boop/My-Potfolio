@@ -54,27 +54,23 @@ export default function Navbar(props) {
 
     <a href="/" className='relative text-white transition-all duration-300 hover:text-purple-400 group' onClick={() => setIsOpen(false)}>
       <span>Home</span>
-      <span className='absolute left-0 -bottom-1 w-0 h-0.5 bg-purple-600 transition-all duration-300 group-hover:w-full'></span>
     </a>
 
     <a href="About" className='relative text-white transition-all duration-300 hover:text-purple-400 group' onClick={() => setIsOpen(false)}>
       <span>About</span>
-      <span className='absolute left-0 -bottom-1 w-0 h-0.5 bg-purple-600 transition-all duration-300 group-hover:w-full'></span>
     </a>
 
     <a href="skills" className='relative text-white transition-all duration-300 hover:text-purple-400 group' onClick={() => setIsOpen(false)}>
       <span>Skills</span>
-      <span className='absolute left-0 -bottom-1 w-0 h-0.5 bg-purple-600 transition-all duration-300 group-hover:w-full'></span>
     </a>
 
     <a href="projects" className='relative text-white transition-all duration-300 hover:text-purple-400 group' onClick={() => setIsOpen(false)}>
       <span>Projects</span>
-      <span className='absolute left-0 -bottom-1 w-0 h-0.5 bg-purple-600 transition-all duration-300 group-hover:w-full'></span>
     </a>
 
     <a href="experience" className='relative text-white transition-all duration-300 hover:text-purple-400 group' onClick={() => setIsOpen(false)}>
       <span>Experience</span>
-      <span className='absolute left-0 -bottom-1 w-0 h-0.5 bg-purple-600 transition-all duration-300 group-hover:w-full'></span>
+      
     </a>
   </div>
 )}
