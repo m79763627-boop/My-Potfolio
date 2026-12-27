@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Hand&family=Playwrite+FR+Trad+Guides&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+ --font-primary: "Saira", sans-serif;
+  --color-dark-bg: #0f0f13;
+  --color-dark-card: #18181f;
+  --color-primary: #e11d48;
+  --color-primary-hover: #be123c;
+  --color-text-muted: #9ca3af;
+}
+
+.nav-link-underline {
+  position: relative;
+}
+
+.nav-link-underline::after {
+  content: "";
+  position: absolute; 
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background-color: var(--accent-crimson);
+  transition: width 0.25s ease;
+}
+
+.nav-link-underline:hover::after {
+  width: 100%;
+}
