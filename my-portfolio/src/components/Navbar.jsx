@@ -6,10 +6,11 @@ import { useState } from 'react'
 export default function Navbar(props) {
 
   const [isOpen, setIsOpen] = useState(false)
+  console.log(isOpen)
 
   return (
     <>
-    <nav className='fixed w-full bg-dark-bg/90 backdrop-blur-sm py-4 px-8 shadow-lg font-primary'>
+    <nav className='fixed w-full bg-dark-bg/60 backdrop-blur-sm py-4 px-8 shadow-lg font-primary'>
     <div className="contenar mx-auto flex items-center justify-between">
     <div className="logo fe text-3xl">
       <a href="/">
