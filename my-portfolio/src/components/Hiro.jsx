@@ -14,7 +14,7 @@ function Hiro() {
     transition={{ duration: 0.6, ease: "easeOut" }}
     viewport={{ once: true }}
     id="home"
-    className=" font-primary w-full min-h-screen flex items-center pt-24 pb-16 bg-linear-to-r from-[#1a1a1a] via-[#2d2d2d] to-[#1a1a1a] px-16"
+    className=" font-primary w-full min-h-screen flex items-center pt-24 pb-16 bg-linear-to-br from-[#09090b] via-[#17090d] to-[#050505] px-16"
   >
     <div className="flex flex-col md:flex-row items-center justify-between w-full px-6">
       <div className="md:w-1/2 mb-10 md:mb-0 text-white text-[300px] md:text-5xl font-bold">
@@ -39,14 +39,14 @@ function Hiro() {
         className='text-yellow-400'/>
 
           </div>
-          <p className='text-lg mt-5'>I create stunning web experiences with modern technologies and <br />innovative design.</p>
+          <p className='text-lg mt-5 font-normal'>I create stunning web experiences with modern technologies and <br />innovative design.</p>
 
           <div className='text-[18px] mt-10 flex items-center gap-5'>
-        <a href="/" className='p-5 bg-blue-800 rounded-2xl  shadow-lg'>Show Project</a>
-        <a href="/"className='p-5  rounded-2xl  shadow-lg border   border-wite'>About Me</a>
+        <a href="/" className='p-5 bg-blue-600 rounded-2xl  shadow-lg hover:bg-blue-900 transition-all duration-300 ease-out hover:translate-y-[-5px]'>Show Project</a>
+        <a href="/"className='p-5  rounded-2xl  shadow-lg border   border-wite  transition-all duration-300 ease-out hover:translate-y-[-5px]'>About Me</a>
       </div>
       </div>
-
+  
     </div>
     
     {/* ডানপাশ */}
