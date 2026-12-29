@@ -28,3 +28,8 @@
 .nav-link-underline:hover::after {
   width: 100%;
 }
+
+.Typewriter__cursor {
+    color: #a855f7;
+    width: 80px;
+}
