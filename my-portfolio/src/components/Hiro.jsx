@@ -42,7 +42,7 @@ function Hiro() {
           <p className='text-lg mt-5 font-normal'>I create stunning web experiences with modern technologies and <br />innovative design.</p>
 
           <div className='text-[18px] mt-10 flex items-center gap-5'>
-        <a href="/" className='p-5 bg-blue-600 rounded-2xl  shadow-lg hover:bg-blue-900 transition-all duration-300 ease-out hover:translate-y-[-5px]'>Show Project</a>
+        <a href="/" className='p-5 bg-blue-600 rounded-2xl  shadow-lg hover:bg-blue-900 transition-all duration-300 ease-out hover:translate-y-[-5px]'>View Projects</a>
         <a href="/"className='p-5  rounded-2xl  shadow-lg border   border-wite  transition-all duration-300 ease-out hover:translate-y-[-5px]'>About Me</a>
       </div>
       </div>

@@ -10,10 +10,10 @@ export default function Navbar(props) {
 
   return (
     <>
-    <nav className='fixed w-full bg-dark-bg/60 backdrop-blur-sm py-4 px-8 shadow-lg font-primary'>
+    <nav className='fixed w-full bg-dark-bg/60 backdrop-blur-sm py-4 px-17 shadow-lg font-primary'>
     <div className="contenar mx-auto flex items-center justify-between">
     <div className="logo fe text-3xl">
-      <a href="/">
+      <a href="/" className='font-bold'>
       {props.TitleName}
       </a>
       </div>
@@ -36,7 +36,7 @@ export default function Navbar(props) {
         <span className='absolute left-0 -bottom-1 w-0 h-0.5 bg-purple-600 transition-all duration-300 group-hover:w-full'></span>
         </a>
         <a href="exprience" className='relative text-white transition-all duration-300 hover:text-purple-400 group'>
-        <span>Exprience</span>
+        <span>Experience</span>
         <span className='absolute left-0 -bottom-1 w-0 h-0.5 bg-purple-600 transition-all duration-300 group-hover:w-full'></span>
         </a>
       </div>
